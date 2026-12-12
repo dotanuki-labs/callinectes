@@ -14,7 +14,7 @@ rustup component add clippy
 
 echo
 echo "🦀 Installing cargo-deny"
-cargo install cargo-deny@0.22.2 --force --quiet --locked
+cargo install cargo-deny@0.22.3 --force --quiet --locked
 
 echo
 echo "🦀 Installing cargo-msrv"
